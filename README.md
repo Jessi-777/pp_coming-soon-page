@@ -1,1 +1,1 @@
-# pawfect_plug_cmoing-soon-page
+# pawfect_plug_coming-soon-page
